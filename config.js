@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://adsl-they-buses-midwest.trycloudflare.com";
+window.VAULT_ORIGIN = "https://universal-practitioners-listed-grades.trycloudflare.com";
