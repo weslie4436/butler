@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://bureau-homepage-obtained-storm.trycloudflare.com";
+window.VAULT_ORIGIN = "https://incident-quest-charging-navigate.trycloudflare.com";
