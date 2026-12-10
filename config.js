@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://shows-job-merger-plants.trycloudflare.com";
+window.VAULT_ORIGIN = "https://bureau-homepage-obtained-storm.trycloudflare.com";
