@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://universal-practitioners-listed-grades.trycloudflare.com";
+window.VAULT_ORIGIN = "https://tackle-entity-reducing-upcoming.trycloudflare.com";
