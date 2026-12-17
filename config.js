@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://understand-amend-incidence-himself.trycloudflare.com";
+window.VAULT_ORIGIN = "https://commonly-capture-scanners-peoples.trycloudflare.com";
