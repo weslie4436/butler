@@ -1,1 +1,1 @@
-window.VAULT_ORIGIN = "https://commonly-capture-scanners-peoples.trycloudflare.com";
+window.VAULT_ORIGIN = "https://filled-combo-ooo-bargain.trycloudflare.com";
